@@ -34,4 +34,12 @@ $ weixin --help
 --config file       //配置文件的相对或者绝对路径
 ```
 
-#### 开启服务器之后需要输入appId,然后进入参数匹配页面手动进行匹配，即可。
+开启服务器之后需要输入appId,然后进入参数匹配页面手动进行匹配，即可。
+
+```启动方式
+$ weixin --port 80
+$ weixin --port 8080 --host www.node-weixin.com
+$ weixin --port 8080 --host www.node-weixin.com --config config.json
+
+
+config 文件的格式参考： [格式](https://github.com/node-weixin/node-weixin-express/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F)
