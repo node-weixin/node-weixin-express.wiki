@@ -1,3 +1,13 @@
+## demo
+
+为了方便了解express能做什么，现在已经可以通过网站很直接的察看demo信息了。
+
+[demo](http://express.ngrok.t1bao.com/)
+
+对于ID是1000的公共号来说，他的访问地址是：
+
+[http://xxx.com/appId/config/app](http://express.ngrok.t1bao.com/1000/config/app)
+
 ## 安装
 
 ```sh
