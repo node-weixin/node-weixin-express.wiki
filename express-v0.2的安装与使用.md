@@ -14,7 +14,19 @@
 $ npm install --g node-weixin-express
 ```
 
+## 需安装npm3
 
+npm 的版本要大于3,否则无法正常运行。
+
+因为settings, sessions是通过npm包进行共享的，npm3以下的npm包无法实现这一功能。
+
+所以如果没有安装npm3，需要升级到npm3。
+
+命令如下：
+
+```sh
+$ npm install -g npm
+```
 ## 使用说明
 
 安装后在命令行会多出一个命令:
